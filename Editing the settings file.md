@@ -28,14 +28,18 @@ You can edit this property in the following JSON format:
 
 ## The PlayCommand property
 
-The `PlayCommand` property tells KVideoLauncher what command line to use to start the video player and play a playlist. Replace the specific playlist file path with `<playlist.m3u8>` so that whenever you press the Play button, KVideoLauncher generates a playlist file and replaces the `<playlist.m3u8>` in the command with its path to start the player.
+The `PlayCommands` property is a list of strings which tells KVideoLauncher what command lines to execute after you press the 'Play' button. Please use `<playlist.m3u8>` to replace the specific playlist file path. In this way, after pressing the 'Play' button, KVideoLauncher will generate a playlist file and replace `<playlist.m3u8>` in the commands with its path to execute the command lines.
 
 You can edit this property in the following JSON format:
 
 ```json
 {
     ...
-    "PlayCommand": "(string)",
+    "PlayCommand": [
+        "(string)",
+        "(string)",
+        ...
+    ],
     ...
 }
 ```
