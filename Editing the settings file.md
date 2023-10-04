@@ -2,6 +2,20 @@
 
 The settings file for KVideoLauncher is stored in the same directory as the software, you can use a text editor to edit it. After opening and closing KVideoLauncher for the first time, KVideoLauncher will set all settings to default values, which you can edit on this basis.
 
+## The ExitCommand property
+
+The `ExitCommand` property is a string, which tells KVideoLauncher what command to execute when exiting.
+
+You can edit this property in the following JSON format:
+
+```json
+{
+    ...
+    "ExitCommand": "(string)",
+    ...
+}
+```
+
 ## The PinnedDirectories property
 
 The `PinnedDirectories` property specifies the pinned directories that will appear in the 'Frequent' list, identified by blue pushpins. The property is a list of type DirectoryDisplayingInfo. 
@@ -48,6 +62,20 @@ The command should be written like this:
 
 ```
 video-player.exe <playlist.m3u8> 
+```
+
+## The StartupCommand property
+
+The `StartupCommand` property is a string, which tells KVideoLauncher what command to execute when starting up.
+
+You can edit this property in the following JSON format:
+
+```json
+{
+    ...
+    "StartupCommand": "(string)",
+    ...
+}
 ```
 
 ## The SubtitleFileExtensions property
